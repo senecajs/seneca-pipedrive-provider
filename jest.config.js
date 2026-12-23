@@ -12,6 +12,6 @@ module.exports = {
     "^@src/(.*)$": "<rootDir>/src/$1", // This helps in importing modules with absolute paths
   },
   globals: {
-    "process.env.PIPEDRIVE_API_KEY": "a4cad8d995eb742a14b27d8faac6287cdd9e3706", // Replace with your API key or mock value
+    "process.env.PIPEDRIVE_API_KEY": process.env.PIPEDRIVE_API_KEY || "", // Set it in the environment, never in this file
   },
 };
